@@ -15939,6 +15939,9 @@
 						"nextWeek": {
 							"type": "string"
 						},
+						"pickDate": {
+							"type": "string"
+						},
 						"startsOn": {
 							"type": "string"
 						},
@@ -15955,6 +15958,7 @@
 						"datePlaceholder",
 						"thisWeekend",
 						"nextWeek",
+						"pickDate",
 						"startsOn",
 						"beforeStart",
 						"afterDue"
